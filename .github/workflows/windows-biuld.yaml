@@ -90,6 +90,12 @@ jobs:
           name: hardware-rental-windows-x64
           path: windows-bundle
 
+      - name: Download Windows MSIX
+        uses: actions/download-artifact@v4
+        with:
+          name: hardware-rental-windows-x64-msix
+          path: windows-msix
+
       - name: Create GitHub Release
         shell: pwsh
         env:
@@ -97,5 +103,6 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           $zip = 'hardware-rental-windows-x64.zip'
+          $msix = 'windows-msix/hardware-rental-windows-x64.msix'
           Compress-Archive -Path 'windows-bundle/*' -DestinationPath $zip
-          gh release create "$env:GITHUB_REF_NAME" "$zip" --verify-tag --generate-notes
+          gh release create "$env:GITHUB_REF_NAME" "$zip" "$msix" --verify-tag --generate-notes
