@@ -3,6 +3,10 @@ description: Offline desktop workspace for hardware rental shops.
 publish_to: none
 version: 0.1.0+1
 
+msix_config:
+  display_name: Hardware Rental
+  publisher_display_name: Pulindu Kodithuwakku
+
 environment:
   sdk: ^3.10.0
 
