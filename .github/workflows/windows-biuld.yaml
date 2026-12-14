@@ -65,7 +65,6 @@ jobs:
           dart run msix:create `
             --build-windows false `
             --install-certificate false `
-            --display-name 'Hardware Rental' `
             --output-path build/msix `
             --output-name hardware-rental-windows-x64
 

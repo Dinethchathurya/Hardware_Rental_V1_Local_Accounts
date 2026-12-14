@@ -6,6 +6,10 @@ version: 0.1.0+1
 msix_config:
   display_name: Hardware Rental
   publisher_display_name: Pulindu Kodithuwakku
+  identity_name: PulinduKodithuwakku.hardwarerental
+  publisher: CN=1ED16945-D3B7-4498-9A95-8A1B55DDFD60
+  msix_version: 1.0.0.0
+  store: true
 
 environment:
   sdk: ^3.10.0
