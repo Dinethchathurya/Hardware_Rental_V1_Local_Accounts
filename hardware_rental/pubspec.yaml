@@ -4,7 +4,7 @@ publish_to: none
 version: 0.1.0+1
 
 msix_config:
-  display_name: Hardware Rental
+  display_name: hardware_rental
   publisher_display_name: Pulindu Kodithuwakku
   identity_name: PulinduKodithuwakku.hardwarerental
   publisher: CN=1ED16945-D3B7-4498-9A95-8A1B55DDFD60
